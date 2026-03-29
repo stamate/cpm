@@ -1,0 +1,37 @@
+{
+  "name": "claude-project-manager",
+  "version": "1.0.0",
+  "description": "CLI tool to browse, analyze, search, and migrate Claude Code projects",
+  "type": "module",
+  "bin": {
+    "cpm": "./bin/cpm.js"
+  },
+  "scripts": {
+    "start": "node bin/cpm.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stamate/cpm.git"
+  },
+  "homepage": "https://github.com/stamate/cpm",
+  "bugs": {
+    "url": "https://github.com/stamate/cpm/issues"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude",
+    "claude-code",
+    "project-manager",
+    "session-manager",
+    "migration",
+    "cli",
+    "anthropic"
+  ],
+  "dependencies": {
+    "commander": "^13.1.0"
+  }
+}
